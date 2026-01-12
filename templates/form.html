@@ -1,0 +1,17 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSRF</title>
+</head>
+<body>
+    <h2>TP - Formulaire protégé contre csrf</h2>
+    <form action="/submit" method="post">
+        <input type="text" name="message" placeholder="Votre Message">
+        <input type="hidden" name="csrf_token" value="{{ csrf_token }}">
+        <br><br>
+        <input type="submit" value="Envoyer">
+    </form>
+</body>
+</html>
